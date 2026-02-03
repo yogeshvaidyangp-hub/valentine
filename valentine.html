@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💌</title>
+  <style>
+    body {
+      background: #fff0f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial;
+    }
+    a {
+      font-size: 30px;
+      padding: 20px 40px;
+      color: white;
+      background: hotpink;
+      border-radius: 15px;
+      text-decoration: none;
+      box-shadow: 0 0 20px pink;
+    }
+  </style>
+</head>
+<body>
+  <a href="valentine.html">Click this 💖</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine 💘</title>
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: hotpink;
+      font-size: 45px;
+      margin-top: 100px;
+    }
+
+    button {
+      font-size: 25px;
+      padding: 15px 30px;
+      margin: 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: hotpink;
+      color: white;
+    }
+
+    #no {
+      background: white;
+      color: hotpink;
+      position: absolute;
+    }
+
+    .heart {
+      position: absolute;
+      color: pink;
+      font-size: 25px;
+      animation: float 6s infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh); opacity: 0; }
+      100% { transform: translateY(-10vh); opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>💗 Will you be my Valentine? 💗</h1>
+
+<button id="yes" onclick="yesClick()">Yes 💖</button>
+<button id="no" onmouseover="moveNo()">No 💔</button>
+
+<script>
+  function yesClick() {
+    window.location.href = "yes.html";
+  }
+
+  function moveNo() {
+    const x = Math.random() * window.innerWidth;
+    const y = Math.random() * window.innerHeight;
+    document.getElementById("no").style.left = x + "px";
+    document.getElementById("no").style.top = y + "px";
+  }
+
+  // floating hearts
+  setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💗";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+  }, 300);
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>She Said Yes 💍</title>
+  <style>
+    body {
+      background: hotpink;
+      color: white;
+      font-family: 'Comic Sans MS', cursive;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    💖 Yayyyy! 💖<br><br>
+    You just made me the happiest person 💍<br><br>
+    I love you 💕
+  </h1>
+</body>
+</html>
